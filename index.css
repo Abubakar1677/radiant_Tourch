@@ -1,0 +1,239 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    line-height: 1.6;
+    color: #333;
+  }
+
+  section {
+    padding: 60px 20px;
+  }
+
+  h2 {
+    text-align: center;
+    color: #b30059;
+    margin-bottom: 30px;
+  }
+
+  /* Landing */
+  .landing {
+    height: 100vh;
+    background-image: url('images/ian-dooley-y_CSTKJ0bEs-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left; /* Align text next to logo */
+    position: relative;
+    padding: 0 20px;
+    color: white;
+  }
+  
+  .landing-content {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between logo and text */
+  }
+ 
+   
+  .logo {
+    width: 100px; /* Adjust size as needed */
+    height: auto;
+    border:1px solid black;
+    border-radius: 50%;
+  }
+  
+  .landing-text h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #800040;
+  }
+  
+  .landing-text p {
+    font-size: 1.3rem;
+    color: black;
+  }
+  
+  /* About */
+  main{
+    background-image: url(images/element5-digital-ceWgSMd8rvQ-unsplash.jpg);
+    background-size: cover;      /* Cover entire section */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat;
+  }
+  .about p {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+  }
+
+  /* Services */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+
+  .service-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  .service-card:hover{
+    transform: scale(1.05);
+    border: 2px solid black;
+  }
+
+  .service-card h3 {
+    color: #b30059;
+    margin-bottom: 10px;
+  }
+
+  /* Pricing Table */
+  table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border: 2px solid black;
+  }
+
+  table th, table td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+    border: 2px solid black;
+    color: #dd1d7d;
+    font-weight: bold;
+  }
+
+  table th {
+    background: #ffcce6;
+    color: black;
+  }
+
+  /* Forms */
+  form {
+    width: 60%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  input, textarea, button {
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+  }
+
+  button {
+    background: #b30059;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #800040;
+  }
+
+  /* testimonial */
+  .testimonials {
+    padding: 60px 20px;
+    background: #fce4ec; /* soft pink background */
+    text-align: center;
+  }
+  
+  .testimonials h2 {
+    color: #b30059;
+    margin-bottom: 40px;
+  }
+  
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .testimonial-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .testimonial-card h4 {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #b30059;
+  }
+  
+  /* Optional: add client images */
+  .testimonial-card img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    background: #b30059;
+    color: white;
+    padding: 30px 20px;
+  }
+
+  footer .social-icons {
+    margin-top: 10px;
+  }
+
+  footer .social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+    /* text-decoration: none; */
+  }
+
+  /* Responsive */
+  @media(max-width:768px){
+    .landing-content {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .logo {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+  
+    .landing-text h1 {
+      font-size: 2.5rem;
+    }
+  
+    .landing-text p {
+      font-size: 1.1rem;
+    }
+  
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+  }
